@@ -1,0 +1,2 @@
+# AFTERLIFE
+Minecraft Plugin
